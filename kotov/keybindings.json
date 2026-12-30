@@ -1,0 +1,22 @@
+[
+    {
+        "key": "ctrl+alt+f",
+        "command": "editor.action.formatDocument"
+    },
+    {
+        "key": "ctrl+alt+t",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    {
+        "key": "ctrl+alt+s",
+        "command": "workbench.action.files.saveAll"
+    },
+    {
+        "key": "ctrl+alt+c",
+        "command": "editor.action.clipboardCopyAction"
+    },
+    {
+        "key": "ctrl+alt+v",
+        "command": "editor.action.clipboardPasteAction"
+    }
+]

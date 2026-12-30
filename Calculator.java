@@ -19,7 +19,7 @@ public class Calculator {
         }
         return (double) a / b;
     }
-
+System.out.println("12");
     public static void main(String[] args) {
         Calculator calc = new Calculator();
         System.out.println("Сумма: " + calc.add(10, 5));
